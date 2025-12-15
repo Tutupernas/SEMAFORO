@@ -1,0 +1,10 @@
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\bin\Debug\SEMAFORO.exe.config
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\bin\Debug\SEMAFORO.exe
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\bin\Debug\SEMAFORO.pdb
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\obj\Debug\SEMAFORO.csproj.AssemblyReference.cache
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\obj\Debug\SEMAFORO.Form1.resources
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\obj\Debug\SEMAFORO.Properties.Resources.resources
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\obj\Debug\SEMAFORO.csproj.GenerateResource.cache
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\obj\Debug\SEMAFORO.csproj.CoreCompileInputs.cache
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\obj\Debug\SEMAFORO.exe
+C:\Users\torta\source\repos\SEMAFORO\SEMAFORO\obj\Debug\SEMAFORO.pdb
